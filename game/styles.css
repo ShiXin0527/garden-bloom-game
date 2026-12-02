@@ -1,0 +1,22 @@
+/* Garden Bloom page shell: the canvas fills the window, keeping its 16:9 shape. */
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: #1d2b18;
+  overflow: hidden;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#game {
+  width: min(100vw, calc(100vh * 1280 / 720));
+  height: min(100vh, calc(100vw * 720 / 1280));
+  display: block;
+  cursor: pointer;
+}
